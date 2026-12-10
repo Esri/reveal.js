@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+		/>
+
+		<title>FedGIS 2027</title>
+
+		<link rel="stylesheet" href="dist/reset.css" />
+		<link rel="stylesheet" href="dist/reveal.css" />
+		<link rel="stylesheet" href="dist/theme/black.css" />
+		<link rel="stylesheet" href="dist/plugin/highlight/monokai.css" />
+
+		<style>
+			:root {
+				--r-background-color: #111146;
+				--r-main-color: #fff;
+				--r-heading-font: Arial, Helvetica Neue, Helvetica, sans-serif;
+				--r-main-font: Arial, Helvetica Neue, Helvetica, sans-serif;
+				--r-heading-font-weight: normal;
+				--r-heading-text-transform: none;
+				--r-heading-text-shadow: none;
+				--r-section-subhead-color: #bee3ff;
+			}
+
+			.reveal .slides section {
+				box-sizing: border-box;
+				padding-right: 5%;
+				padding-left: 5%;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section data-background="images/2027/fedgis/01.jpg" data-background-size="contain">
+					<h1 style="text-align: left; font-size: 90px; max-width: 1000px">Presentation Title!</h1>
+					<p style="text-align: left; font-size: 48px; color: var(--r-section-subhead-color)">
+						Name(s)
+					</p>
+					<p style="text-align: left; font-size: 48px">
+						Slides:
+						<a href="https://example.com"><code>https://example.com</code></a>
+					</p>
+				</section>
+
+				<section data-markdown data-background="images/2027/fedgis/03.jpg">
+					<script type="text/template">
+						## Content Headline
+
+						- Bullet 1
+						- Bullet 2
+						- Bullet 3
+					</script>
+				</section>
+
+				<section data-background="images/2027/fedgis/04.jpg">
+					<h2 style="text-align: left">Section Title</h2>
+					<p style="text-align: left; color: var(--r-section-subhead-color)">Demo Subtitle</p>
+				</section>
+
+				<section data-markdown data-background="images/2027/fedgis/03.jpg">
+					<script type="text/template">
+						## Content Headline
+
+						Code block support:
+
+						```js []
+						const hello = 'Hello';
+						const world = 'World';
+						alert(`${hello} ${world}!`);
+						```
+					</script>
+				</section>
+
+				<section data-background="images/2027/fedgis/05.jpg">
+					<h2 style="text-align: right">Demo Title</h2>
+					<p style="text-align: right; color: var(--r-section-subhead-color)">Section Subtitle</p>
+				</section>
+
+				<!-- Certificate of attendance slide -->
+				<section
+					aria-label="Certificate of attendance information"
+					data-background="images/2027/fedgis/06.jpg"
+					data-background-size="contain"
+				></section>
+
+				<!-- Feedback slide (02.jpg and 07.jpg are identical) -->
+				<section
+					aria-label="Please share your feedback in the event app"
+					data-background="images/2027/fedgis/07.jpg"
+					data-background-size="contain"
+				></section>
+
+				<!-- Esri closing slide -->
+				<section
+					aria-label="Esri: The Science of Where"
+					data-background="images/2027/fedgis/08.jpg"
+					data-background-size="contain"
+				></section>
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="dist/plugin/notes.js"></script>
+		<script src="dist/plugin/markdown.js"></script>
+		<script src="dist/plugin/highlight.js"></script>
+		<script>
+			Reveal.initialize({
+				width: 1600,
+				height: 900,
+				hash: true,
+				plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+			});
+		</script>
+	</body>
+</html>
