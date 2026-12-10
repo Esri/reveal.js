@@ -1,4 +1,4 @@
-import { RevealPlugin } from 'reveal.js';
+import { RevealPlugin } from '../../js/reveal.d.ts';
 export interface NotesPlugin extends RevealPlugin {
     id: 'notes';
     open(): void;

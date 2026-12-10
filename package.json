@@ -1,6 +1,6 @@
 {
 	"name": "esri-reveal.js-templates",
-	"version": "6.0.0",
+	"version": "6.0.2",
 	"description": "reveal.js templates that look like official PowerPoint templates for Esri conferences",
 	"homepage": "https://github.com/esri/reveal.js",
 	"subdomain": "revealjs",
@@ -19,7 +19,7 @@
 		"build": "tsc && vite build && vite build -c vite.config.styles.ts && vite build -c plugin/highlight/vite.config.ts && vite build -c plugin/markdown/vite.config.ts && vite build -c plugin/math/vite.config.ts && vite build -c plugin/notes/vite.config.ts && vite build -c plugin/search/vite.config.ts && vite build -c plugin/zoom/vite.config.ts && node scripts/add-banner.js dist/reveal.js",
 		"package": "node scripts/zip.js",
 		"test": "node scripts/test.js",
-		"react:build": "vite build -c react/vite.config.ts",
+		"react:build": "npm run --prefix react build",
 		"react:demo": "npm run --prefix react demo",
 		"react:test": "npm run --prefix react test"
 	},
@@ -87,7 +87,7 @@
 	"devEngines": {
 		"runtime": {
 			"name": "node",
-			"version": ">=20.19.0",
+			"version": ">=22.12.0",
 			"onFail": "error"
 		}
 	},
@@ -97,22 +97,27 @@
 		"presentation"
 	],
 	"devDependencies": {
+		"esbuild": "^0.28.1",
 		"fitty": "^2.4.2",
 		"glob": "^13.0.6",
 		"highlight.js": "^11.11.1",
 		"jszip": "^3.10.1",
-		"marked": "^17.0.4",
+		"marked": "^17.0.5",
 		"marked-smartypants": "^1.1.11",
 		"node-qunit-puppeteer": "^2.2.1",
+		"puppeteer": "^25.8.0",
 		"qunit": "^2.25.0",
-		"sass": "^1.97.3",
-		"typescript": "^5.9.3",
-		"vite": "^7.3.1",
+		"sass": "^1.98.0",
+		"typescript": "^6.0.2",
+		"vite": "^8.0.16",
 		"vite-plugin-dts": "^4.5.4"
 	},
 	"overrides": {
 		"@microsoft/api-extractor": {
 			"minimatch": "10.2.4"
+		},
+		"node-qunit-puppeteer": {
+			"puppeteer": "$puppeteer"
 		}
 	}
 }

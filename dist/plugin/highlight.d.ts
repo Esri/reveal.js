@@ -1,5 +1,5 @@
 import { HLJSApi } from 'highlight.js';
-import { RevealPlugin } from 'reveal.js';
+import { RevealPlugin } from '../../js/reveal.d.ts';
 export interface HighlightLine {
     start?: number;
     end?: number;

@@ -1,4 +1,4 @@
-import { RevealPlugin } from 'reveal.js';
+import { RevealPlugin } from '../../js/reveal.d.ts';
 export interface KaTeXPlugin extends RevealPlugin {
     id: 'katex';
 }

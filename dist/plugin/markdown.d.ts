@@ -1,4 +1,4 @@
-import { MarkdownConfig, RevealPlugin } from 'reveal.js';
+import { MarkdownConfig, RevealPlugin } from '../../js/reveal.d.ts';
 import { Marked } from 'marked';
 export interface MarkdownSlidifyOptions {
     separator?: string | null;

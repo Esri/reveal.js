@@ -8,6 +8,7 @@
 
 		/* Bundler mode */
 		"moduleResolution": "bundler",
+		"paths": { "reveal.js": ["./js/reveal.d.ts"] },
 		"allowImportingTsExtensions": true,
 		"resolveJsonModule": true,
 		"isolatedModules": true,
